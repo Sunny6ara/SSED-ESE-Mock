@@ -25,7 +25,7 @@ Last updated: 2026-12-17 18:15 IST
 | Lab 3 - Terraform | DONE | live 6/6 PASS; after destroy 5 PASS + 1 SKIP (TC3.5 by design) | 9d1d35e | no |
 | Lab 4 - Kubernetes | DONE | 7/7 PASS incl. self-healing (`evidence/lab4/verify-lab4.log`) | 5dc5f6e | no |
 | Lab 5 - Helm | DONE | 6/6 PASS (`evidence/lab5/verify-lab5.log`) | pending commit | no |
-| Lab 6 - Monitoring | NOT STARTED (files written, not deployed/tested) | - | not committed (`monitoring/` untracked) | no |
+| Lab 6 - Monitoring | DONE | 5/5 PASS (`evidence/lab6/verify-lab6.log`) | pending commit | no |
 | Docs/evidence | NOT STARTED | - | - | no |
 | Final `--suite all` + report.json/junit.xml | NOT STARTED | - | - | no |
 
